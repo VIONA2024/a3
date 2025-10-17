@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard — Charity Hub</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div>💼 Charity Admin</div>
+    <div>
+      <a href="index.html">Events</a>
+      <a href="edit.html">New Event</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h1>All Events</h1>
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Title</th>
+          <th>Category</th>
+          <th>City</th>
+          <th>Status</th>
+          <th>Start</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="event-table"></tbody>
+    </table>
+  </main>
+
+  <script src="./js/api.js"></script>
+  <script src="./js/list.js"></script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Charity Admin — Edit / New Event</title>
+  <link rel="stylesheet" href="./css/style.css" />
+  <style>
+    body {
+      background: #f9fafb;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+    }
+
+    nav.navbar {
+      background: #1e40af;
+      color: #fff;
+      padding: 12px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    main.container {
+      max-width: 800px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 32px;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 24px;
+      color: #1e3a8a;
+    }
+
+    form {
+      display: grid;
+      gap: 16px;
+    }
+
+    label {
+      font-weight: 600;
+      color: #334155;
+    }
+
+    input, select {
+      padding: 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 15px;
+      width: 100%;
+      transition: border 0.2s;
+    }
+
+    input:focus, select:focus {
+      outline: none;
+      border-color: #2563eb;
+      box-shadow: 0 0 0 2px #bfdbfe;
+    }
+
+    .btn {
+      background: #2563eb;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 12px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .btn:hover {
+      background: #1e40af;
+    }
+
+    .success {
+      background: #dcfce7;
+      border: 1px solid #86efac;
+      color: #166534;
+      padding: 10px;
+      border-radius: 8px;
+      text-align: center;
+      margin-top: 16px;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div>💼 Charity Admin</div>
+    <div>
+      <a href="index.html">📋 Events</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h1 id="page-title">Create New Event</h1>
+    <form id="event-form">
+      <label>Title</label>
+      <input type="text" name="title" placeholder="Event title" required />
+
+      <label>Venue</label>
+      <input type="text" name="venue" placeholder="Venue" required />
+
+      <label>City</label>
+      <input type="text" name="city" placeholder="City" required />
+
+      <label>Category</label>
+      <select name="category_id" id="cat"></select>
+
+      <label>Start Time</label>
+      <input type="datetime-local" name="start_time" required />
+
+      <label>End Time</label>
+      <input type="datetime-local" name="end_time" required />
+
+      <label>Goal Amount</label>
+      <input type="number" name="goal_amount" placeholder="Goal Amount" required />
+
+      <button type="submit" class="btn">💾 Save Event</button>
+    </form>
+    <p id="msg" class="success" hidden>Event saved successfully!</p>
+  </main>
+
+  <script src="./js/api.js"></script>
+  <script src="./js/edit.js"></script>
+</body>
+</html>
